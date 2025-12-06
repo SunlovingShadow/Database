@@ -1,0 +1,55 @@
+[
+{
+  "username": "anshul",
+  "email": "anshul@gmail.com",
+  "password": "hashed_pass_123",
+  "fullName": "Anshul Tyagi",
+  "phone": "9876543210",
+  "role": "CUSTOMER"
+}
+
+{
+  "username": "vanshika_shop",
+  "email": "vanshika.shop@gmail.com",
+  "password": "hashed_pass_234",
+  "fullName": "Vanshika Sharma",
+  "phone": "9899001122",
+  "role": "SHOPKEEPER"
+}
+
+{
+  "username": "snigdha",
+  "email": "admin.snigdha@gmail.com",
+  "password": "hashed_pass_321",
+  "fullName": "Snigdha Verma",
+  "phone": "9810012233",
+  "role": "CUSTOMER"
+}
+
+{
+  "username": "rahul",
+  "email": "rahul@gmail.com",
+  "password": "rahul_pass",
+  "fullName": "Rahul Singh",
+  "phone": "9876501122",
+  "role": "SHOPKEEPER"
+}
+
+{
+  "username": "priya",
+  "email": "priya@gmail.com",
+  "password": "priya_pass",
+  "fullName": "Priya Mehra",
+  "phone": "9818897722",
+  "role": "CUSTOMER"
+}
+{
+  "username": "admin",
+  "email": "admin@gmail.com",
+  "password": "admin_pass",
+  "fullName": "Admin",
+  "phone": "9999999999",
+  "role": "ADMIN"
+}
+]
+
